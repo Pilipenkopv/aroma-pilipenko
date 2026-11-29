@@ -11,101 +11,31 @@ header { background: linear-gradient(135deg, #2d5016, #4a7c23); color: white; pa
 nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
 nav a { color: white; text-decoration: none; font-size: 16px; }
 nav a:hover { opacity: 0.8; }
-.hero { background: linear-gradient(135deg, #e0f7fa, #b2ebf2); padding: 80px 20px; text-align: center; }
-.hero h1 { font-size: 42px; color: #00838f; margin-bottom: 15px; }
+.hero { background: linear-gradient(135deg, #fff8e1, #ffecb3); padding: 80px 20px; text-align: center; }
+.hero h1 { font-size: 42px; color: #f57c00; margin-bottom: 15px; }
 .hero p { font-size: 20px; color: #5a6c5d; max-width: 700px; margin: 0 auto; }
 .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
 .breadcrumb { font-size: 14px; color: #7f8c8d; margin-bottom: 30px; }
 .breadcrumb a { color: #2d5016; text-decoration: none; }
 .breadcrumb a:hover { text-decoration: underline; }
 .oils-list { display: flex; flex-direction: column; gap: 30px; }
-.oil-item { background: white; border-radius: 16px; padding: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border-left: 5px solid #00838f; }
-.oil-item h3 { font-size: 24px; color: #00838f; margin-bottom: 5px; }
+.oil-item { background: white; border-radius: 16px; padding: 35px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); border-left: 5px solid #f57c00; }
+.oil-item h3 { font-size: 24px; color: #f57c00; margin-bottom: 5px; }
 .oil-item .latin { font-style: italic; color: #7f8c8d; font-size: 14px; margin-bottom: 15px; }
 .oil-item p { font-size: 16px; color: #5a6c5d; margin-bottom: 10px; }
-.oil-item strong { color: #00838f; }
+.oil-item strong { color: #f57c00; }
 .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 15px 0; }
-.spec { background: #e0f7fa; padding: 12px; border-radius: 8px; }
-.spec strong { display: block; font-size: 13px; color: #00838f; margin-bottom: 5px; }
+.spec { background: #fff8e1; padding: 12px; border-radius: 8px; }
+.spec strong { display: block; font-size: 13px; color: #f57c00; margin-bottom: 5px; }
 .spec span { font-size: 14px; color: #5a6c5d; }
-.back-link { display: inline-block; margin-bottom: 30px; color: #00838f; text-decoration: none; font-size: 16px; }
+.back-link { display: inline-block; margin-bottom: 30px; color: #f57c00; text-decoration: none; font-size: 16px; }
 .back-link:hover { text-decoration: underline; }
-.warning { background: #e0f7fa; border-left: 4px solid #00838f; padding: 20px; border-radius: 10px; margin-top: 40px; }
-.warning strong { color: #006064; }
-.warning p { color: #006064; font-size: 15px; }
+.warning { background: #fff3e0; border-left: 4px solid #f57c00; padding: 20px; border-radius: 10px; margin-top: 40px; }
+.warning strong { color: #e65100; }
+.warning p { color: #e65100; font-size: 15px; }
 footer { background: #2c3e50; color: white; text-align: center; padding: 30px 20px; font-size: 14px; }
 </style>
-
-<style>
-.floating-buttons {
-    position: fixed;
-    right: 25px;
-    bottom: 110px;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    z-index: 999;
-}
-
-.floating-btn::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
-    transition: left 0.5s;
-}
-.floating-btn:hover::before {
-    left: 100%;
-}
-.floating-btn:hover {
-    transform: scale(1.2) translateY(-8px);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
-}
-.floating-btn svg {
-    width: 32px;
-    height: 32px;
-    fill: white;
-    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
-    transition: transform 0.3s;
-}
-.floating-btn:hover svg {
-    transform: scale(1.1);
-}
-.floating-btn 
-.floating-btn .tooltip::after {
-    content: '';
-    position: absolute;
-    right: -8px;
-    top: 50%;
-    transform: translateY(-50%);
-    border-width: 8px 0 8px 8px;
-    border-style: solid;
-    border-color: transparent transparent transparent rgba(0,0,0,0.9);
-}
-.floating-btn:hover 
-
-
-.btn-email {
-    background: linear-gradient(135deg, #ea4335 0%, #fbbc05 50%, #ea4335 100%);
-    animation-delay: 1s;
-}
-@keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-8px); }
-}
-.floating-btn:hover {
-    animation: none;
-}
-@keyframes pulse-ring {
-    0% { box-shadow: 0 8px 25px rgba(0,0,0,0.3), 0 0 0 0 rgba(255,255,255,0.4); }
-    70% { box-shadow: 0 8px 25px rgba(0,0,0,0.3), 0 0 0 15px rgba(255,255,255,0); }
-    100% { box-shadow: 0 8px 25px rgba(0,0,0,0.3), 0 0 0 0 rgba(255,255,255,0); }
-}
-
-</style><link rel="stylesheet" href="mobile.css">
+<link rel="stylesheet" href="mobile.css">
 <link rel="stylesheet" href="premium.css">
 </head>
 <body>
@@ -115,74 +45,72 @@ footer { background: #2c3e50; color: white; text-align: center; padding: 30px 20
 <a href="services.html">Услуги</a>
 <a href="contact.html">Связь</a>
 </nav></header>
-<section class="hero"><h1>Лёгкие базовые масла</h1><p>Быстро впитываются, не оставляют жирной плёнки</p></section>
+<section class="hero"><h1>Лёгкие базовые масла</h1><p>Быстро впитываются, не оставляют жирной плёнки. Идеальны для массажа и ежедневного ухода.</p></section>
 <div class="container">
 <div class="breadcrumb">
 <a href="index.html">Главная</a> &gt; <a href="aromatherapy.html">Ароматерапия</a> &gt; <a href="base-oils.html">Базовые масла</a> &gt; Лёгкие масла
 </div>
 <a href="base-oils.html" class="back-link">&larr; Вернуться к разделу Базовые масла</a>
-<a href="symptoms.html" class="back-link" style="display:inline-block;margin-bottom:10px;color:#2a9d8f;text-decoration:none;font-weight:bold">← Подобрать анализы по симптомам</a>
 <div class="oils-list">
 <div class="oil-item">
 <h3>Масло виноградной косточки</h3>
 <div class="latin">Vitis vinifera</div>
 <div class="specs">
-<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (60-70%), олеиновая (15-20%)</span></div>
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (до 72%), олеиновая (16%), альфа-линоленовая (менее 1%)</span></div>
 <div class="spec"><strong>Комедогенность:</strong><span>1 (очень низкая)</span></div>
-<div class="spec"><strong>Срок годности:</strong><span>6-12 месяцев</span></div>
-<div class="spec"><strong>Текстура:</strong><span>Очень лёгкая, сухая, мгновенно впитывается</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>3 года в холодильнике</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Очень лёгкая, высокая проникающая способность</span></div>
 </div>
-<p><strong>Свойства:</strong> вяжущее, регулирует себум, сужает поры, богато антиоксидантами (проантоцианидины)</p>
-<p><strong>Применение:</strong> идеальная база для массажа, уход за жирной кожей, не оставляет следов на белье</p>
+<p><strong>Свойства:</strong> сильное противовоспалительное и регенерирующее действие, тонизирует, освежает, стягивает поры, не комедогенно, богато витамином E и фитостеринами</p>
+<p><strong>Применение:</strong> ежедневный уход, маски для лица, массаж, уход за волосами и телом, подходит для жирной и нормальной кожи</p>
 </div>
 <div class="oil-item">
 <h3>Масло жожоба</h3>
 <div class="latin">Simmondsia chinensis</div>
 <div class="specs">
-
 <div class="spec"><strong>Состав:</strong><span>Восковые эфиры: эйкозеновая (65-80%), эруковая (15-25%)</span></div>
 <div class="spec"><strong>Комедогенность:</strong><span>2 (низкая)</span></div>
-<div class="spec"><strong>Срок годности:</strong><span>Не ограничен (жидкий воск)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>Более 10 лет (жидкий воск, не окисляется)</span></div>
 <div class="spec"><strong>Текстура:</strong><span>Лёгкая, похожа на себум кожи</span></div>
 </div>
-<p><strong>Свойства:</strong> регулирует выработку себума, защищает от потери влаги, не окисляется</p>
-<p><strong>Применение:</strong> универсальная лёгкая база, уход за лицом, удаление макияжа</p>
+<p><strong>Свойства:</strong> обладает хорошей проникающей способностью, противовоспалительным эффектом, стабилизирует каротиноиды в смесях, не окисляется</p>
+<p><strong>Применение:</strong> универсальная база для ежедневного ухода, разведение эфирных масел, демакияж, уход за волосами и ногтями, детская косметика</p>
 </div>
 <div class="oil-item">
 <h3>Масло лесного ореха (фундука)</h3>
 <div class="latin">Corylus avellana</div>
 <div class="specs">
-<div class="spec"><strong>Состав жирных кислот:</strong><span>Олеиновая (75-85%), линолевая (10-15%)</span></div>
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Олеиновая (75-85%), линолевая (10-15%), пальмитиновая (5-7%)</span></div>
 <div class="spec"><strong>Комедогенность:</strong><span>1-2 (низкая)</span></div>
 <div class="spec"><strong>Срок годности:</strong><span>6-12 месяцев</span></div>
 <div class="spec"><strong>Текстура:</strong><span>Сухая, быстро впитывается</span></div>
 </div>
-<p><strong>Свойства:</strong> регулирует секрецию сальных желез, сужает поры, укрепляет капилляры</p>
-<p><strong>Применение:</strong> массаж лица, уход за комбинированной кожей, контур глаз</p>
+<p><strong>Свойства:</strong> лёгкое, быстро впитывающееся масло, подходит для жирной и комбинированной кожи, не оставляет жирного блеска</p>
+<p><strong>Применение:</strong> массаж, ежедневный уход, база для эфирных масел, уход за жирной кожей</p>
 </div>
 <div class="oil-item">
 <h3>Масло абрикосовой косточки</h3>
 <div class="latin">Prunus armeniaca</div>
 <div class="specs">
-<div class="spec"><strong>Состав жирных кислот:</strong><span>Олеиновая (60-70%), линолевая (20-30%)</span></div>
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Олеиновая (58.8%), линолевая (29.3%), пальмитиновая (5.8%)</span></div>
 <div class="spec"><strong>Комедогенность:</strong><span>2 (низкая)</span></div>
-<div class="spec"><strong>Срок годности:</strong><span>6-12 месяцев</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>2 года в холодильнике</span></div>
 <div class="spec"><strong>Текстура:</strong><span>Лёгкая, быстро впитывается</span></div>
 </div>
-<p><strong>Свойства:</strong> смягчает, богато витамином A и E, улучшает цвет лица, подходит для чувствительной кожи</p>
-<p><strong>Применение:</strong> ежедневный уход за лицом, массаж, уход за кожей вокруг глаз</p>
+<p><strong>Свойства:</strong> питает, увлажняет кожу, выравнивает поры и цвет лица, богато витамином E и фитостеролами</p>
+<p><strong>Применение:</strong> ежедневный уход за лицом, массаж, уход за кутикулой, основа для косметических смесей</p>
 </div>
 <div class="oil-item">
-<h3>Сафлоровое масло</h3>
-<div class="latin">Carthamus tinctorius</div>
+<h3>Масло сафлоровое</h3>
+<div class="latin">Carthamus</div>
 <div class="specs">
-<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (70-80%), олеиновая (10-20%)</span></div>
-<div class="spec"><strong>Комедогенность:</strong><span>0 (не забивает поры)</span></div>
-<div class="spec"><strong>Срок годности:</strong><span>6-12 месяцев</span></div>
-<div class="spec"><strong>Текстура:</strong><span>Очень лёгкая, почти невесомая</span></div>
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (до 78%), олеиновая (до 14%), пальмитиновая (до 7%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>0 (не комедогенно)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>6-12 мес (нераф.), 2 года (раф.)</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Очень лёгкое, "сухое"</span></div>
 </div>
-<p><strong>Свойства:</strong> одно из самых лёгких масел, богато линолевой кислотой, увлажняет без жирности, подходит для акне</p>
-<p><strong>Применение:</strong> база для лёгких сывороток, уход за жирной и проблемной кожей, массаж</p>
+<p><strong>Свойства:</strong> витамин K повышает свертываемость крови и ускоряет заживление ран, фитостеролы снижают холестерин, нормализуют гормональный фон, основа антицеллюлитных смесей</p>
+<p><strong>Применение:</strong> для похудения, антицеллюлитные смеси, косметика для смешанной кожи, основа для мыла. Точка дымления 107°C (нераф.), 266°C (раф.)</p>
 </div>
 <div class="oil-item">
 <h3>Масло подсолнечника (высокоолеиновое)</h3>
@@ -193,71 +121,119 @@ footer { background: #2c3e50; color: white; text-align: center; padding: 30px 20
 <div class="spec"><strong>Срок годности:</strong><span>12-18 месяцев</span></div>
 <div class="spec"><strong>Текстура:</strong><span>Лёгкая, нейтральный аромат</span></div>
 </div>
-<p><strong>Свойства:</strong> богато витамином E, лёгкое, доступное, подходит для чувствительной и детской кожи</p>
-<p><strong>Применение:</strong> база для разведения эфирных масел, массаж, уход за телом</p>
+<p><strong>Свойства:</strong> пищевое масло, в косметике практически не используется. Наиболее ценно масло первого холодного отжима</p>
+<p><strong>Применение:</strong> в пище — нерафинированное первого холодного отжима. Точка дымления 87-107°C (нераф.), 230°C (раф.)</p>
 </div>
-</div>
-<div class="warning">
-<strong>Совет:</strong>
-<p>Лёгкие масла идеальны для массажа (не оставляют жирных следов на белье), для жирной и комбинированной кожи, а также как база для сывороток с эфирными маслами. Для очень сухой кожи их лучше смешивать с более питательными маслами (ши, какао, авокадо) в пропорции 50/50.</p>
-</div>
-</div>
-<footer><p>© 2026 Ароматерапия с Павлом Пилипенко. Все права защищены.</p></footer>
-
-<script src="premium.js"></script>
-</body>
-</html>
-
 <div class="oil-item">
-<h3>Масло абрикосовой косточки</h3>
-<div class="latin">Prunus armeniaca</div>
+<h3>Масло мака</h3>
+<div class="latin">Papaver somniferum</div>
 <div class="specs">
-<div class="spec"><strong>Состав жирных кислот:</strong><span>Олеиновая (60-70%), линолевая (20-30%)</span></div>
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (71%), олеиновая (11%), пальмитиновая (9.5%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>1 (очень низкая)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>1 год</span></div>
+<div class="spec"><strong>Текстура:</strong><span>"Сухое" масло, быстро впитывается, не оставляет жирного блеска</span></div>
+</div>
+<p><strong>Свойства:</strong> быстро и легко распределяется по коже, выступает в роли естественного защитного барьера, сильный антиоксидант и омолаживающее средство, богато витамином E и K</p>
+<p><strong>Применение:</strong> массаж, уход за кожей любого типа и возраста, уход за волосами</p>
+</div>
+<div class="oil-item">
+<h3>Масло дыни</h3>
+<div class="latin">Citrullus lanatus</div>
+<div class="specs">
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (55-70%), олеиновая (10-24%), пальмитиновая (7-13%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>1 (очень низкая)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>2 года в холодильнике</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Лёгкая, быстро впитывается, не создаёт плёнки</span></div>
+</div>
+<p><strong>Свойства:</strong> питательное и антивозрастное действие, улучшает трофику кожи, восстанавливает эластичность, регулирует выработку себума, богато фитостеролами и γ-токоферолом</p>
+<p><strong>Применение:</strong> уход за сухой, повреждённой и зрелой кожей, после УФ-воздействия, массаж, уход за волосами</p>
+</div>
+<div class="oil-item">
+<h3>Масло инка-инчи</h3>
+<div class="latin">Plukenetia volubilis</div>
+<div class="specs">
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Альфа-линоленовая (44.7%), линолевая (36.3%), олеиновая (10.1%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>1 (очень низкая)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>1 год в холодильнике</span></div>
+<div class="spec"><strong>Текстура:</strong><span>"Сухое масло", впитывается без образования жирной плёнки</span></div>
+</div>
+<p><strong>Свойства:</strong> восстанавливает липидный барьер, поддерживает увлажнённость и упругость кожи, борется с возрастной сухостью, богато омега-3 (44.7%)</p>
+<p><strong>Применение:</strong> anti-age уход, восстановление барьерной функции, можно принимать внутрь как источник омега-3,6,9</p>
+</div>
+<div class="oil-item">
+<h3>Масло рыжика</h3>
+<div class="latin">Camelina sativa</div>
+<div class="specs">
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Альфа-линоленовая (35%), линолевая (18-22%), эйкозеновая (15-20%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>1 (очень низкая)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>2 года (стабильно благодаря токоферолам)</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Лёгкая</span></div>
+</div>
+<p><strong>Свойства:</strong> восстанавливает барьерную функцию после агрессивных манипуляций (пилинги), нормализует деятельность сальных желез при комедонах, успокаивает кожу после загара, богато омега-3 (35%)</p>
+<p><strong>Применение:</strong> anti-age уход, успокаивающая косметика после загара, нейродермит, экзема</p>
+</div>
+<div class="oil-item">
+<h3>Масло вишнёвой косточки</h3>
+<div class="latin">Prunus subg. Cerasus</div>
+<div class="specs">
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (40-50%), олеиновая (30-45%), α-элеостеариновая (5-10%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>1 (очень низкая)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>2 года в холодильнике</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Лёгкая, прекрасно впитывается, не оставляет жирного блеска</span></div>
+</div>
+<p><strong>Свойства:</strong> уникальная α-элеостеариновая кислота поглощает УФ-излучение, защищая кожу от фотостарения. Выраженный антиоксидант, увлажняет, восстанавливает липидный барьер</p>
+<p><strong>Применение:</strong> уход за кожей любого типа, защита от солнца, уход за кожей вокруг глаз, уход за волосами</p>
+</div>
+<div class="oil-item">
+<h3>Масло конопли</h3>
+<div class="latin">Cannabis sativa</div>
+<div class="specs">
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (45-65%), альфа-линоленовая (14-28%), олеиновая (6-20%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>0 (не комедогенно)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>2 года</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Лёгкая, зелёный оттенок</span></div>
+</div>
+<p><strong>Свойства:</strong> стимулирует обновление клеток кожи, уменьшает явления фолликулярного гиперкератоза, восстанавливает липидный барьер, богато токоферолами</p>
+<p><strong>Применение:</strong> уход за зрелой, сухой кожей с нарушенным барьером, акне, иммуномодулятор при внутреннем применении</p>
+</div>
+<div class="oil-item">
+<h3>Масло хлопковое</h3>
+<div class="latin">Gossypium</div>
+<div class="specs">
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (40-55%), олеиновая (15-35%), пальмитолеиновая (12-24%)</span></div>
+<div class="spec"><strong>Комедогенность:</strong><span>3 (умеренная)</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>3 года</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Лёгкое</span></div>
+</div>
+<p><strong>Свойства:</strong> лёгкое масло с регенерирующим действием при местном (накожном) применении, основа для мацератов</p>
+<p><strong>Применение:</strong> основа для мацератов и разведения СО2 экстрактов, лёгкие косметические средства. Только рафинированное (сырые семена содержат токсичный госсипол)</p>
+</div>
+<div class="oil-item">
+<h3>Масло соевое</h3>
+<div class="latin">Glycine max</div>
+<div class="specs">
+<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (51-57%), олеиновая (23-29%), стеариновая (4.5-7.3%)</span></div>
 <div class="spec"><strong>Комедогенность:</strong><span>2 (низкая)</span></div>
-<div class="spec"><strong>Срок годности:</strong><span>6-12 месяцев</span></div>
-<div class="spec"><strong>Текстура:</strong><span>Лёгкая, быстро впитывается</span></div>
+<div class="spec"><strong>Срок годности:</strong><span>3 года</span></div>
+<div class="spec"><strong>Текстура:</strong><span>Лёгкое, содержит лецитин</span></div>
 </div>
-<p><strong>Свойства:</strong> смягчает, богато витамином A и E, улучшает цвет лица, подходит для чувствительной кожи</p>
-<p><strong>Применение:</strong> ежедневный уход за лицом, массаж, уход за кожей вокруг глаз</p>
-</div>
-<div class="oil-item">
-<h3>Сафлоровое масло</h3>
-<div class="latin">Carthamus tinctorius</div>
-<div class="specs">
-<div class="spec"><strong>Состав жирных кислот:</strong><span>Линолевая (70-80%), олеиновая (10-20%)</span></div>
-<div class="spec"><strong>Комедогенность:</strong><span>0 (не забивает поры)</span></div>
-<div class="spec"><strong>Срок годности:</strong><span>6-12 месяцев</span></div>
-<div class="spec"><strong>Текстура:</strong><span>Очень лёгкая, почти невесомая</span></div>
-</div>
-<p><strong>Свойства:</strong> одно из самых лёгких масел, богато линолевой кислотой, увлажняет без жирности, подходит для акне</p>
-<p><strong>Применение:</strong> база для лёгких сывороток, уход за жирной и проблемной кожей, массаж</p>
-</div>
-<div class="oil-item">
-<h3>Масло подсолнечника (высокоолеиновое)</h3>
-<div class="latin">Helianthus annuus</div>
-<div class="specs">
-<div class="spec"><strong>Состав жирных кислот:</strong><span>Олеиновая (75-90%), линолевая (5-15%)</span></div>
-<div class="spec"><strong>Комедогенность:</strong><span>0-1 (очень низкая)</span></div>
-<div class="spec"><strong>Срок годности:</strong><span>12-18 месяцев</span></div>
-<div class="spec"><strong>Текстура:</strong><span>Лёгкая, нейтральный аромат</span></div>
-</div>
-<p><strong>Свойства:</strong> богато витамином E, лёгкое, доступное, подходит для чувствительной и детской кожи</p>
-<p><strong>Применение:</strong> база для разведения эфирных масел, массаж, уход за телом</p>
+<p><strong>Свойства:</strong> применяется как основа для мацератов и разведения СО2 экстрактов, богато лецитином, витаминами E и K</p>
+<p><strong>Применение:</strong> основа для мацератов, уход за сухой и возрастной кожей, массажные смеси, кремы для тела, шампуни, мыло с нуля</p>
 </div>
 </div>
+<div class="oil-item"><h3>Масло кофе</h3><div class="latin">Coffea arabica / Coffea canephora</div><div class="specs"><div class="spec"><strong>Состав:</strong><span>Линолевая 52-54%, Пальмитиновая 26-27%. Кофеин, хлорогеновая кислота.</span></div><div class="spec"><strong>Срок годности:</strong><span>2 года (только нерафинированное).</span></div></div><p><strong>Свойства:</strong> Антицеллюлитное, жиросжигающее, лифтинг, улучшает микроциркуляцию. Не использовать за 6 часов до сна.</p><p><strong>Применение:</strong> Антицеллюлитные средства, уход за телом, массаж.</p></div>
 <div class="warning">
-<strong>Совет:</strong>
-<p>Лёгкие масла идеальны для массажа (не оставляют жирных следов на белье), для жирной и комбинированной кожи, а также как база для сывороток с эфирными маслами. Для очень сухой кожи их лучше смешивать с более питательными маслами (ши, какао, авокадо) в пропорции 50/50.</p>
+<strong>Важно:</strong>
+<p>Лёгкие масла быстро впитываются и не оставляют жирной плёнки, поэтому идеально подходят для массажа и ежедневного ухода. Масла с высоким содержанием полиненасыщенных кислот (конопля, рыжик, инка-инчи) храните в холодильнике и используйте в течение срока годности. Масла с омега-3 кислотами особенно чувствительны к свету и теплу.</p>
+<div class="oil-item"><h3>Масло шиповника</h3><div class="latin">Rosa mosqueta</div><div class="specs"><div class="spec"><strong>Состав:</strong><span>Линолевая 41-51%, альфа-линоленовая 24-39%</span></div><div class="spec"><strong>Срок годности:</strong><span>2 года</span></div></div><p><strong>Свойства:</strong> "Сухое" масло, быстро впитывается. Мощное противорубцовое средство, восстанавливает увлажнённость.</p><p><strong>Применение:</strong> Шрамы, растяжки, уход за кожей вокруг глаз, пигментные пятна.</p></div>
+<div class="oil-item"><h3>Масло арганы</h3><div class="latin">Argania spinosa</div><div class="specs"><div class="spec"><strong>Состав:</strong><span>Олеиновая 40-50%, линолевая 28-36%</span></div><div class="spec"><strong>Срок годности:</strong><span>2 года в холодильнике</span></div></div><p><strong>Свойства:</strong> "Жидкое золото", впитывается без плёнки. Выравнивает кожу, разглаживает морщины.</p><p><strong>Применение:</strong> Уход за лицом и телом, anti-age косметика, средства для волос.</p></div>
+<div class="oil-item"><h3>Масло грецкого ореха</h3><div class="latin">Juglans regia</div><div class="specs"><div class="spec"><strong>Состав:</strong><span>Линолевая 52.9%, олеиновая 22.2%</span></div><div class="spec"><strong>Срок годности:</strong><span>1 год в холодильнике</span></div></div><p><strong>Свойства:</strong> Лёгкое, смягчает сухую кожу, anti-age, улучшает загар.</p><p><strong>Применение:</strong> Уход за сухой и зрелой кожей, средства для загара.</p></div>
+<div class="oil-item"><h3>Масло льняное</h3><div class="latin">Linum usitatissimum</div><div class="specs"><div class="spec"><strong>Состав:</strong><span>Альфа-линоленовая (Омега-3) до 53.4%</span></div><div class="spec"><strong>Срок годности:</strong><span>3-12 мес, после вскрытия 1 мес</span></div></div><p><strong>Свойства:</strong> Регенерация тканей, эластичность кожи и суставов, антиоксидант.</p><p><strong>Применение:</strong> Anti-age уход, восстановление после нагрузок, внутрь 1-2 ст. ложки в день.</p></div>
+<div class="oil-item"><h3>Масло примулы вечерней</h3><div class="latin">Oenothera biennis</div><div class="specs"><div class="spec"><strong>Состав:</strong><span>Линолевая 66-76%, гамма-линоленовая 9-10%</span></div><div class="spec"><strong>Срок годности:</strong><span>2 года</span></div></div><p><strong>Свойства:</strong> Стимулирует регенерацию, помогает при ПМС и климаксе.</p><p><strong>Применение:</strong> Зрелая, сухая кожа, нейродермит, экзема, уход за ногтями.</p></div>
 </div>
 </div>
 <footer><p>© 2026 Ароматерапия с Павлом Пилипенко. Все права защищены.</p></footer>
-
 <script src="premium.js"></script>
 </body>
 </html>
-
-
-
-
-
 
